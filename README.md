@@ -6,5 +6,5 @@
 * **Группа:** ФМ-14-26
 
 ## Курсы
-* [Сертификат 1](certificates/course_1.pdf)
-* [Сертификат 2](certificates/course_2.png)
+* [ОСновы Git и GitHub](certificates/course_1.pdf)
+* [Система контроля версий. Git/Gitlab](certificates/course_2.png)
