@@ -9,6 +9,30 @@ elif (ov1 > 1 or ov2 > 1 or y < 0 or x < 0) and (ov1 < 1 or ov2 > 1 or y > 0 or 
 else: 
     print('лежит на границе')
 
+import random
+
+
+x = random.randint(-2, 2)
+y = random.randint(-2, 2)
+c1 = x ** 2 + (y - 1) ** 2 
+c2 = (x - 1) ** 2 + y ** 2
+c3 = x ** 2 + (y + 1) ** 2
+c4 = (x + 1) ** 2 + y ** 2
+c5 = x ** 2 + y ** 2
+if c4 <= 1 and c5 > 1 and y >= 0:
+    print(x, y, 'точка в области M1')
+elif c1 <= 1 and c2 <= 1 and c5 > 1:
+    print(x, y, 'точка в области M2')
+elif c4 <= 1 and c3 <= 1:
+    print(x, y, 'точка в области M3')
+elif c2 <= 1 and c5 > 1 and x <= 1 and y <= 0:
+    print(x, y, 'точка в области M4')
+elif -2 <= y <= -1 and -2 <= x <= 0 and c3 > 1:
+    print(x, y, 'точка в области M5')
+else:
+    print(x, y, 'точка не попадает ни в одну область')
+    
+
 
 
 
