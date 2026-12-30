@@ -9,4 +9,4 @@
 * [ОСновы Git и GitHub](certificates/course_1.pdf)
 * [Система контроля версий. Git/Gitlab](certificates/course_2.png)
 
-Контактная информация: conflict-demo-branch
+Контактная информация: вариант из ветки conflict-demo
