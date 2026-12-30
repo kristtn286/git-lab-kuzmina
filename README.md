@@ -9,4 +9,5 @@
 * [ОСновы Git и GitHub](certificates/course_1.pdf)
 * [Система контроля версий. Git/Gitlab](certificates/course_2.png)
 
-Контактная информация: вариант из ветки main
+## Сайт-визитка (GitHub Pages)
+* **Ссылка на сайт:** [Открыть портфолио](https://kristtn286.github.io/git-lab-kuzmina/)
