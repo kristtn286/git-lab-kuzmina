@@ -8,3 +8,5 @@
 ## Курсы
 * [ОСновы Git и GitHub](certificates/course_1.pdf)
 * [Система контроля версий. Git/Gitlab](certificates/course_2.png)
+
+Контактная информация: main-branch
